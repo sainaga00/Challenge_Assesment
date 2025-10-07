@@ -1,0 +1,120 @@
+:root{
+    --bg:#0b0f12;
+    --panel:#12181d;
+    --ink:#e8eef3;
+    --muted:#9aa7b3;
+    --accent:#4cc9f0;
+    --warn:#ffb703;
+    --radius:12px;
+  }
+  
+  *{ box-sizing:border-box; }
+  
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+    color:var(--ink);
+    background:linear-gradient(180deg, #0a0e12, #0d1318 40%, #0a0e12 100%);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  
+  .container{
+    max-width:960px;
+    margin-inline:auto;
+    padding:28px 20px 48px;
+  }
+  
+  .header h1{
+    margin:0 0 6px 0;
+    font-weight:700;
+    letter-spacing:.2px;
+  }
+  
+  .sub{
+    margin:0 0 18px 0;
+    color:var(--muted);
+  }
+  
+  .card{
+    background:var(--panel);
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:var(--radius);
+    padding:20px;
+    margin-top:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  
+  .card-title{
+    margin:0 0 12px 0;
+    font-size:1.1rem;
+    color:#cfe7ff;
+  }
+  
+  .grid{
+    display:grid;
+    gap:14px;
+  }
+  @media (min-width: 720px){
+    .grid{ grid-template-columns: repeat(3, 1fr); }
+  }
+  
+  .field label{
+    display:block;
+    margin-bottom:6px;
+    color:var(--muted);
+    font-size:.95rem;
+  }
+  
+  .field input{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:10px;
+    background:#0f1419;
+    color:var(--ink);
+    outline:none;
+  }
+  .field input:focus{
+    border-color:var(--accent);
+    box-shadow:0 0 0 3px rgba(76,201,240,.2);
+  }
+  
+  .warn{
+    min-height:1.2em;
+    margin-top:10px;
+    color:var(--warn);
+  }
+  
+  .kpi-grid{
+    display:grid;
+    gap:12px;
+  }
+  @media (min-width: 720px){
+    .kpi-grid{ grid-template-columns: repeat(3, 1fr); }
+  }
+  
+  .kpi{
+    padding:14px;
+    border:1px dashed rgba(255,255,255,.12);
+    border-radius:10px;
+    background:#0f1419;
+  }
+  
+  .kpi-label{
+    color:var(--muted);
+    font-size:.9rem;
+    margin-bottom:6px;
+  }
+  
+  .kpi-value{
+    font-size:1.6rem;
+    font-weight:700;
+    letter-spacing:.3px;
+  }
+  
+  .footer{
+    margin-top:18px;
+    color:var(--muted);
+  }
+  

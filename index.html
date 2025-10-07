@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel KPI Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Hotel KPI Calculator</h1>
+      <p class="sub">Enter hotel core metrics and see KPIs update in real time.</p>
+    </header>
+
+    <section class="card">
+      <h2 class="card-title">Inputs</h2>
+      <div class="grid">
+        <div class="field">
+          <label for="totalRooms">Total Rooms Available</label>
+          <input id="totalRooms" type="number" min="0" step="1" placeholder="e.g., 150" />
+        </div>
+
+        <div class="field">
+          <label for="roomsSold">Rooms Sold</label>
+          <input id="roomsSold" type="number" min="0" step="1" placeholder="e.g., 120" />
+        </div>
+
+        <div class="field">
+          <label for="totalRevenue">Total Room Revenue ($)</label>
+          <input id="totalRevenue" type="number" min="0" step="0.01" placeholder="e.g., 18500.50" />
+        </div>
+      </div>
+
+      <p id="warn" class="warn" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">Calculated KPIs</h2>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Occupancy</div>
+          <div id="kpi-occupancy" class="kpi-value">0.00%</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Average Daily Rate (ADR)</div>
+          <div id="kpi-adr" class="kpi-value">$0.00</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Revenue per Available Room (RevPAR)</div>
+          <div id="kpi-revpar" class="kpi-value">$0.00</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Formulas: Occupancy = Rooms Sold / Total Rooms Available × 100 · ADR = Total Room Revenue / Rooms Sold · RevPAR = Total Room Revenue / Total Rooms Available</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html> 
+
+
+
